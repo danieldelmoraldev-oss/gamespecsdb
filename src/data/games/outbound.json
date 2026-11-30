@@ -1,12 +1,12 @@
 {
   "title": "Outbound",
-  "publisher": "Silver Lining",
+  "publisher": "Silver Lining Interactive",
   "releaseDate": "2026-05-14",
   "kind": "native",
   "fileSize": {
     "currentGB": 3.1,
     "source": "https://www.nintendo.com/us/store/products/outbound-switch-2/",
-    "checked": "2026-11-23"
+    "checked": "2026-11-30"
   },
   "physical": {
     "format": "full-cartridge",
