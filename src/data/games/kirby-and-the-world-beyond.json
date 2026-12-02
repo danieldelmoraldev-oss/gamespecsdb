@@ -1,0 +1,47 @@
+{
+  "title": "Kirby and the World Beyond",
+  "publisher": "Nintendo",
+  "releaseDate": "2027-03-04",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 9.7,
+    "source": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
+    "checked": "2026-12-02",
+    "estimate": true
+  },
+  "physical": {
+    "format": "game-key-card",
+    "source": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+    "checked": "2026-12-02"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
+    "priceUSD": 69.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {
+      "system": 2
+    },
+    "languages": [
+      "Japanese",
+      "British English",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Korean",
+      "Dutch",
+      "Simplified Chinese",
+      "Latin American Spanish",
+      "Canadian French",
+      "Brazilian Portuguese",
+      "Traditional Chinese",
+      "American English"
+    ],
+    "switch1SizeGB": null,
+    "developer": ""
+  }
+}
