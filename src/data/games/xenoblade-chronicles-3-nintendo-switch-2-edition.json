@@ -4,10 +4,9 @@
   "releaseDate": "2026-12-03",
   "kind": "edition",
   "fileSize": {
-    "currentGB": 42.6,
+    "currentGB": 40.0,
     "source": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/",
-    "checked": "2026-12-02",
-    "estimate": true
+    "checked": "2026-12-03"
   },
   "physical": {
     "format": "full-cartridge",
@@ -16,7 +15,7 @@
   },
   "eshop": {
     "url": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/",
-    "priceUSD": null,
+    "priceUSD": 69.99,
     "playModes": [
       "TV mode",
       "Tabletop mode",

@@ -4,10 +4,9 @@
   "releaseDate": "2026-12-03",
   "kind": "native",
   "fileSize": {
-    "currentGB": 11.7,
+    "currentGB": 9.6,
     "source": "https://www.nintendo.com/us/store/products/dragon-quest-monsters-the-withered-world-switch-2/",
-    "checked": "2026-12-02",
-    "estimate": true
+    "checked": "2026-12-03"
   },
   "physical": {
     "format": "game-key-card",
