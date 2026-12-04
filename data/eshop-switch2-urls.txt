@@ -86,6 +86,7 @@ arcade-archives-2-swimmer-switch-2
 arcade-archives-2-syvalion-switch-2
 arcade-archives-2-tag-team-wrestling-switch-2
 arcade-archives-2-tatakae-big-fighter-switch-2
+arcade-archives-2-tecmo-cup-switch-2
 arcade-archives-2-tekken-switch-2
 arcade-archives-2-the-outfoxies-switch-2
 arcade-archives-2-thundercade-switch-2
@@ -184,6 +185,7 @@ console-archives-doraemon-switch-2
 console-archives-elevator-action-switch-2
 console-archives-firework-thrower-kantaros-53-stations-of-the-tokaido-switch-2
 console-archives-geki-oh-shienryu-switch-2
+console-archives-heavy-barrel-switch-2
 console-archives-hercules-no-eikou-ii-taitan-no-metsubou-switch-2
 console-archives-ishin-no-arashi-switch-2
 console-archives-karate-champ-switch-2
@@ -336,6 +338,8 @@ fatal-frame-ii-crimson-butterfly-remake-digital-deluxe-edition-switch-2
 fatal-frame-ii-crimson-butterfly-remake-switch-2
 fatal-fury-city-of-the-wolves-standard-edition-switch-2
 fatal-fury-city-of-the-wolves-starter-edition-switch-2
+fate-extra-record-digital-deluxe-edition-switch-2
+fate-extra-record-switch-2
 figment-1-plus-figment-2-switch-2
 figment-1-switch-2
 figment-2-switch-2
@@ -642,6 +646,7 @@ reanimal-switch-2
 red-dead-redemption-nintendo-switch-2-edition-switch-2
 reel-fishing-days-of-summer-nintendo-switch-2-edition-switch-2
 relayer-advanced-definitive-edition-switch-2
+remothered-red-nuns-legacy-deluxe-edition-switch-2
 remothered-red-nuns-legacy-switch-2
 resident-evil-2-deluxe-edition-switch-2
 resident-evil-3-switch-2
@@ -926,6 +931,7 @@ yakuza-kiwami-2-switch-2
 yakuza-kiwami-3-and-dark-ties-deluxe-edition-switch-2
 yakuza-kiwami-3-and-dark-ties-switch-2
 yakuza-kiwami-switch-2
+yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-plus-2-and-extreme-switch-2
 yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-2-switch-2
 yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-switch-2
 yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2

@@ -4,10 +4,9 @@
   "releaseDate": "2026-12-03",
   "kind": "edition",
   "fileSize": {
-    "currentGB": 17.2,
+    "currentGB": 11.8,
     "source": "https://www.nintendo.com/us/store/products/thief-the-dark-project-remastered-nintendo-switch-2-edition-switch-2/",
-    "checked": "2026-12-03",
-    "estimate": true
+    "checked": "2026-12-04"
   },
   "physical": {
     "format": "full-cartridge",
