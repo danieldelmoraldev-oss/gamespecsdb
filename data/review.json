@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "unmatched": [
   {
    "title": "007 First Light",
@@ -10,11 +10,6 @@
   },
   {
    "title": "Borderlands 4",
-   "format": "game-key-card",
-   "candidates": []
-  },
-  {
-   "title": "Danganronpa 2x2",
    "format": "game-key-card",
    "candidates": []
   },
@@ -97,11 +92,6 @@
   },
   {
    "title": "Pastry Panic!",
-   "format": "full-cartridge",
-   "candidates": []
-  },
-  {
-   "title": "Ravenswatch: Nintendo Switch 2 Edition",
    "format": "full-cartridge",
    "candidates": []
   },

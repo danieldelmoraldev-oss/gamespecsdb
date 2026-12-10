@@ -4,10 +4,9 @@
   "releaseDate": "2026-12-10",
   "kind": "native",
   "fileSize": {
-    "currentGB": 104.5,
+    "currentGB": 42.4,
     "source": "https://www.nintendo.com/us/store/products/attack-on-titan-3-switch-2/",
-    "checked": "2026-12-09",
-    "estimate": true
+    "checked": "2026-12-10"
   },
   "physical": {
     "format": "game-key-card",

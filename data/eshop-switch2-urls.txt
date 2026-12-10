@@ -14,6 +14,7 @@ akiba-lost-digital-deluxe-edition-switch-2
 akiba-lost-switch-2
 alien-rogue-incursion-evolved-edition-deluxe-switch-2
 alien-rogue-incursion-evolved-edition-switch-2
+alphadia-f-nintendo-switch-2-edition-switch-2
 alphadia-i-and-ii-nintendo-switch-2-edition-switch-2
 alphadia-iii-nintendo-switch-2-edition-switch-2
 amanda-the-adventurer-3-switch-2
@@ -50,6 +51,7 @@ arcade-archives-2-dirt-dash-switch-2
 arcade-archives-2-elevator-action-switch-2
 arcade-archives-2-exzisus-switch-2
 arcade-archives-2-final-lap-switch-2
+arcade-archives-2-front-line-switch-2
 arcade-archives-2-galactic-warriors-switch-2
 arcade-archives-2-gee-bee-switch-2
 arcade-archives-2-hyper-crash-switch-2
@@ -79,6 +81,7 @@ arcade-archives-2-scion-switch-2
 arcade-archives-2-scrambled-egg-switch-2
 arcade-archives-2-seicross-switch-2
 arcade-archives-2-shot-rider-switch-2
+arcade-archives-2-space-chaser-switch-2
 arcade-archives-2-space-cyclone-switch-2
 arcade-archives-2-space-invaders-part-ii-switch-2
 arcade-archives-2-space-invaders-switch-2
@@ -186,6 +189,7 @@ console-archives-dezaemon-switch-2
 console-archives-doraemon-switch-2
 console-archives-elevator-action-switch-2
 console-archives-firework-thrower-kantaros-53-stations-of-the-tokaido-switch-2
+console-archives-front-line-switch-2
 console-archives-geki-oh-shienryu-switch-2
 console-archives-heavy-barrel-switch-2
 console-archives-hercules-no-eikou-ii-taitan-no-metsubou-switch-2
@@ -243,6 +247,9 @@ daemon-x-machina-titanic-scion-switch-2
 daisenryaku-ssb-2-power-up-edition-switch-2
 daisenryaku-ssb-2-switch-2
 daisenryaku-ssb-2-ultimate-ex-edition-switch-2
+danganronpa-2x2-digital-deluxe-app-switch-2
+danganronpa-2x2-digital-deluxe-edition-switch-2
+danganronpa-2x2-switch-2
 dark-auction-nintendo-switch-2-edition-switch-2
 darkest-dungeon-ii-nintendo-switch-2-edition-switch-2
 darwins-paradox-switch-2
@@ -642,6 +649,7 @@ raidou-remastered-the-mystery-of-the-soulless-army-digital-deluxe-edition-switch
 raidou-remastered-the-mystery-of-the-soulless-army-switch-2
 ratatan-digital-deluxe-edition-switch-2
 ratatan-switch-2
+ravenswatch-nintendo-switch-2-edition-switch-2
 rayman-legends-retold-deluxe-edition-switch-2
 rayman-legends-retold-switch-2
 rayman-origins-enhanced-edition-switch-2
@@ -743,6 +751,7 @@ sprawl-zero-switch-2
 spyder-agent-8-switch-2
 spyro-a-realm-beyond-switch-2
 squirrel-with-a-gun-switch-2
+stage-tour-switch-2
 star-fox-switch-2
 star-ocean-the-second-story-r-switch-2
 star-trek-voyager-across-the-unknown-captains-collection-switch-2
@@ -754,6 +763,7 @@ stardew-valley-nintendo-switch-2-edition-switch-2
 stardust-wish-of-witch-switch-2
 starsand-island-switch-2
 starseeker-astroneer-expeditions-founders-edition-switch-2
+starseeker-astroneer-expeditions-switch-2
 starship-troopers-ultimate-bug-war-switch-2
 station-manager-nintendo-switch-2-edition-switch-2
 station-to-station-switch-2
@@ -797,6 +807,7 @@ tcg-card-shop-simulator-switch-2
 teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition-switch-2
 teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition-switch-2
 teeto-switch-2
+terranigma-nintendo-switch-2-edition-switch-2
 the-adventures-of-elliot-the-millennium-tales-digital-deluxe-edition-switch-2
 the-adventures-of-elliot-the-millennium-tales-switch-2
 the-ascent-ultimate-edition-switch-2
@@ -852,6 +863,7 @@ the-witchs-bakery-switch-2
 they-are-billions-switch-2
 thief-the-dark-project-remastered-nintendo-switch-2-edition-switch-2
 titanium-court-switch-2
+to-a-t-switch-2
 toem-2-switch-2
 tokyo-scramble-switch-2
 tomb-raider-definitive-edition-switch-2

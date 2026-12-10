@@ -1,0 +1,33 @@
+{
+  "title": "Danganronpa 2x2",
+  "publisher": "Spike Chunsoft US",
+  "releaseDate": "2027-01-14",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 15.4,
+    "source": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/",
+    "checked": "2026-12-10",
+    "estimate": true
+  },
+  "physical": {
+    "format": "game-key-card",
+    "source": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+    "checked": "2026-12-10"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch-2/",
+    "priceUSD": 59.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {},
+    "languages": [
+      "Japanese",
+      "American English"
+    ],
+    "switch1SizeGB": null,
+    "developer": "Gemdrops, Inc."
+  }
+}

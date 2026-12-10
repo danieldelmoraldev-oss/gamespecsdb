@@ -1,0 +1,46 @@
+{
+  "title": "Ravenswatch - Nintendo Switch 2 Edition",
+  "publisher": "Nacon",
+  "releaseDate": "2026-12-10",
+  "kind": "edition",
+  "fileSize": {
+    "currentGB": 4.4,
+    "source": "https://www.nintendo.com/us/store/products/ravenswatch-nintendo-switch-2-edition-switch-2/",
+    "checked": "2026-12-10"
+  },
+  "physical": {
+    "format": "full-cartridge",
+    "source": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+    "checked": "2026-12-10"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/ravenswatch-nintendo-switch-2-edition-switch-2/",
+    "priceUSD": 29.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {
+      "online": 4
+    },
+    "languages": [
+      "Japanese",
+      "British English",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Korean",
+      "Russian",
+      "Simplified Chinese",
+      "Latin American Spanish",
+      "Brazilian Portuguese",
+      "Traditional Chinese",
+      "American English",
+      "Polish"
+    ],
+    "switch1SizeGB": 4.4,
+    "developer": "Passtech Games"
+  }
+}
