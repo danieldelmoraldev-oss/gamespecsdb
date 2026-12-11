@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "unmatched": [
   {
    "title": "007 First Light",
@@ -113,7 +113,10 @@
  ],
  "conflicts": [],
  "anomalies": [],
- "errors": [],
+ "errors": [
+  "danganronpa-2x2-switch-2: The read operation timed out",
+  "stellar-blade-complete-edition-switch-2: The read operation timed out"
+ ],
  "regional": [
   "Daemon X Machina: Titanic Scion",
   "Dynasty Warriors 3: Complete Edition Remastered",

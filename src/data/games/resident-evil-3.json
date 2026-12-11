@@ -1,0 +1,44 @@
+{
+  "title": "Resident Evil 3",
+  "publisher": "CAPCOM",
+  "releaseDate": "2026-10-16",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 11.9,
+    "source": "https://www.nintendo.com/us/store/products/resident-evil-3-switch-2/",
+    "checked": "2026-12-11"
+  },
+  "physical": {
+    "format": "game-key-card",
+    "source": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+    "checked": "2026-12-11"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/resident-evil-3-switch-2/",
+    "priceUSD": 29.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {},
+    "languages": [
+      "Japanese",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Korean",
+      "Russian",
+      "Simplified Chinese",
+      "Latin American Spanish",
+      "Brazilian Portuguese",
+      "Traditional Chinese",
+      "American English",
+      "Polish",
+      "Thai"
+    ],
+    "switch1SizeGB": null,
+    "developer": ""
+  }
+}
