@@ -1,0 +1,40 @@
+{
+  "title": "Spyro: A Realm Beyond",
+  "publisher": "Activision",
+  "releaseDate": "2027-04-02",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 19.5,
+    "source": "https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-switch-2/",
+    "checked": "2026-12-13",
+    "estimate": true
+  },
+  "physical": {
+    "format": "game-key-card",
+    "source": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+    "checked": "2026-12-13"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/spyro-a-realm-beyond-switch-2/",
+    "priceUSD": 59.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {},
+    "languages": [
+      "Japanese",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Simplified Chinese",
+      "Latin American Spanish",
+      "Brazilian Portuguese",
+      "American English"
+    ],
+    "switch1SizeGB": null,
+    "developer": "Toys For Bob"
+  }
+}
