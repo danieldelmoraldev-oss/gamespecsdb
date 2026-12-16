@@ -96,6 +96,11 @@
    "candidates": []
   },
   {
+   "title": "RollerCoaster Tycoon 3: Complete Edition",
+   "format": "full-cartridge",
+   "candidates": []
+  },
+  {
    "title": "Shenmue III Enhanced",
    "format": "full-cartridge",
    "candidates": []
@@ -113,7 +118,13 @@
  ],
  "conflicts": [],
  "anomalies": [],
- "errors": [],
+ "errors": [
+  "hasbro-games-junior-collection-switch-2: The read operation timed out",
+  "lets-sing-2027-switch-2: The read operation timed out",
+  "remothered-red-nuns-legacy-switch-2: The read operation timed out",
+  "the-eminence-in-shadow-phantom-echoes-switch-2: The read operation timed out",
+  "thief-the-dark-project-remastered-nintendo-switch-2-edition-switch-2: The read operation timed out"
+ ],
  "regional": [
   "Daemon X Machina: Titanic Scion",
   "Dynasty Warriors 3: Complete Edition Remastered",
