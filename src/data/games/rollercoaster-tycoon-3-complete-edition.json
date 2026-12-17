@@ -1,0 +1,36 @@
+{
+  "title": "RollerCoaster Tycoon 3 Complete Edition",
+  "publisher": "Atari",
+  "releaseDate": "2026-12-16",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 2.0,
+    "source": "https://www.nintendo.com/us/store/products/rollercoaster-tycoon-3-complete-edition-switch-2/",
+    "checked": "2026-12-17"
+  },
+  "physical": {
+    "format": "full-cartridge",
+    "source": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+    "checked": "2026-12-17"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/rollercoaster-tycoon-3-complete-edition-switch-2/",
+    "priceUSD": 34.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {},
+    "languages": [
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Dutch",
+      "American English"
+    ],
+    "switch1SizeGB": null,
+    "developer": ""
+  }
+}

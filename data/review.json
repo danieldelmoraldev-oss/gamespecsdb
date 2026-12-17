@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "unmatched": [
   {
    "title": "007 First Light",
@@ -44,7 +44,17 @@
    "candidates": []
   },
   {
+   "title": "Gal Guardians: Servants of the Dark",
+   "format": "game-key-card",
+   "candidates": []
+  },
+  {
    "title": "Kitaria Fables 2",
+   "format": "game-key-card",
+   "candidates": []
+  },
+  {
+   "title": "Lords of the Fallen 2",
    "format": "game-key-card",
    "candidates": []
   },
@@ -96,11 +106,6 @@
    "candidates": []
   },
   {
-   "title": "RollerCoaster Tycoon 3: Complete Edition",
-   "format": "full-cartridge",
-   "candidates": []
-  },
-  {
    "title": "Shenmue III Enhanced",
    "format": "full-cartridge",
    "candidates": []
@@ -118,19 +123,14 @@
  ],
  "conflicts": [],
  "anomalies": [],
- "errors": [
-  "hasbro-games-junior-collection-switch-2: The read operation timed out",
-  "lets-sing-2027-switch-2: The read operation timed out",
-  "remothered-red-nuns-legacy-switch-2: The read operation timed out",
-  "the-eminence-in-shadow-phantom-echoes-switch-2: The read operation timed out",
-  "thief-the-dark-project-remastered-nintendo-switch-2-edition-switch-2: The read operation timed out"
- ],
+ "errors": [],
  "regional": [
   "Daemon X Machina: Titanic Scion",
   "Dynasty Warriors 3: Complete Edition Remastered",
   "Full Metal Schoolgirl",
   "Gobble",
   "One Piece: Grand Gourmet",
+  "Professor Layton and the New World of Steam",
   "Shine Post: Be Your Idol",
   "Starbites",
   "Stray"

@@ -1,0 +1,47 @@
+{
+  "title": "Injustice 3",
+  "publisher": "WB Games",
+  "releaseDate": "2027-04-27",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 58.6,
+    "source": "https://www.nintendo.com/us/store/products/injustice-3-switch-2/",
+    "checked": "2026-12-17",
+    "estimate": true
+  },
+  "physical": {
+    "format": "game-key-card",
+    "source": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+    "checked": "2026-12-17"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/injustice-3-switch-2/",
+    "priceUSD": 69.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {
+      "system": 2,
+      "online": 2
+    },
+    "languages": [
+      "Japanese",
+      "French",
+      "German",
+      "Italian",
+      "Spanish",
+      "Korean",
+      "Russian",
+      "Simplified Chinese",
+      "Latin American Spanish",
+      "Brazilian Portuguese",
+      "Traditional Chinese",
+      "American English",
+      "Polish"
+    ],
+    "switch1SizeGB": null,
+    "developer": "NetherRealm Studios"
+  }
+}
