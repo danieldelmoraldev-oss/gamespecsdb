@@ -72,9 +72,11 @@ arcade-archives-2-plump-pop-switch-2
 arcade-archives-2-polaris-switch-2
 arcade-archives-2-quester-switch-2
 arcade-archives-2-rackem-up-switch-2
+arcade-archives-2-radical-radial-switch-2
 arcade-archives-2-rainbow-islands-switch-2
 arcade-archives-2-rave-racer-switch-2
 arcade-archives-2-rezon-switch-2
+arcade-archives-2-ridge-racer-2-switch-2
 arcade-archives-2-ridge-racer-switch-2
 arcade-archives-2-rocn-rope-switch-2
 arcade-archives-2-scion-switch-2
@@ -103,6 +105,7 @@ arcade-archives-2-vball-switch-2
 arcade-archives-2-video-hustler-switch-2
 arcade-archives-2-wiz-switch-2
 arcade-archives-2-xevious-3d-g-switch-2
+arcade-archives-2-xx-mission-switch-2
 armatus-switch-2
 asdivine-knot-nintendo-switch-2-edition-switch-2
 asphalt-legends-nintendo-switch-2-edition-switch-2
@@ -166,6 +169,7 @@ carmageddon-rogue-shift-switch-2
 carpet-cleaning-simulator-switch-2
 cast-n-chill-nintendo-switch-2-edition-switch-2
 castlebound-switch-2
+caves-of-qud-nintendo-switch-2-edition-switch-2
 chillin-by-the-fire-switch-2
 chippy-and-noppo-nintendo-switch-2-edition-switch-2
 chit-chat-party-switch-2
@@ -203,6 +207,7 @@ console-archives-magmax-switch-2
 console-archives-marl-jong-switch-2
 console-archives-master-of-monsters-disciples-of-gaia-switch-2
 console-archives-mezase-senkyu-oh-switch-2
+console-archives-nekozamurai-switch-2
 console-archives-ninja-gaiden-ii-the-dark-sword-of-chaos-switch-2
 console-archives-ninja-gaiden-iii-the-ancient-ship-of-doom-switch-2
 console-archives-ninja-kid-ii-switch-2
@@ -310,6 +315,7 @@ dragon-quest-monsters-the-withered-world-switch-2
 dragon-quest-vii-reimagined-digital-deluxe-edition-switch-2
 dragon-quest-vii-reimagined-switch-2
 dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition-switch-2
+dragon-spira-nintendo-switch-2-edition-switch-2
 dragons-dogma-2-dark-arisen-switch-2
 draw-king-switch-2
 dread-delusion-switch-2
@@ -335,6 +341,7 @@ efootball-kick-off-switch-2
 elden-ring-tarnished-edition-switch-2
 eriksholm-the-stolen-dream-switch-2
 escape-the-backrooms-switch-2
+ever-after-again-a-stories-adventure-switch-2
 everspace-2-galactic-edition-switch-2
 exit-lab-15-rooms-switch-2
 exstetra-digital-deluxe-edition-switch-2
@@ -676,7 +683,6 @@ resident-evil-3-switch-2
 resident-evil-4-gold-edition-switch-2
 resident-evil-7-biohazard-gold-edition-switch-2
 resident-evil-7-gold-edition-and-village-gold-edition-switch-2
-resident-evil-requiem-deluxe-edition-switch-2
 resident-evil-requiem-switch-2
 resident-evil-veronica-switch-2
 resident-evil-village-gold-edition-switch-2
@@ -862,6 +868,7 @@ the-midnight-walk-switch-2
 the-necromancers-tale-switch-2
 the-new-denpa-men-switch-2
 the-outlast-trials-switch-2
+the-precinct-switch-2
 the-prince-of-tennis-sweet-school-festival-40-and-more-nintendo-switch-2-edition-switch-2
 the-ramen-sensei-nintendo-switch-2-edition-switch-2
 the-relic-first-guardian-switch-2
