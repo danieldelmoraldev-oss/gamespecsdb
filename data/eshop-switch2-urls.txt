@@ -52,8 +52,10 @@ arcade-archives-2-elevator-action-switch-2
 arcade-archives-2-exzisus-switch-2
 arcade-archives-2-final-lap-switch-2
 arcade-archives-2-front-line-switch-2
+arcade-archives-2-gaiapolis-switch-2
 arcade-archives-2-galactic-warriors-switch-2
 arcade-archives-2-gee-bee-switch-2
+arcade-archives-2-guzzler-switch-2
 arcade-archives-2-hyper-crash-switch-2
 arcade-archives-2-karnov-switch-2
 arcade-archives-2-konami-gt-switch-2
@@ -214,6 +216,7 @@ console-archives-ninja-kid-ii-switch-2
 console-archives-nobunaga-oda-den-switch-2
 console-archives-nobunagas-ambition-ii-switch-2
 console-archives-nobunagas-ambition-switch-2
+console-archives-raiden-dx-switch-2
 console-archives-raiden-project-switch-2
 console-archives-rhapsody-a-musical-adventure-switch-2
 console-archives-rhapsody-ii-ballad-of-the-little-princess-switch-2
