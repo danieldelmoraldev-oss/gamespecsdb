@@ -1,0 +1,39 @@
+{
+  "title": "Shrek 2 Remastered",
+  "publisher": "Aspyr",
+  "releaseDate": "2026-11-10",
+  "kind": "native",
+  "fileSize": {
+    "currentGB": 7.2,
+    "source": "https://www.nintendo.com/us/store/products/shrek-2-remastered-switch-2/",
+    "checked": "2026-12-30"
+  },
+  "physical": {
+    "format": "game-key-card",
+    "source": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+    "checked": "2026-12-30"
+  },
+  "eshop": {
+    "url": "https://www.nintendo.com/us/store/products/shrek-2-remastered-switch-2/",
+    "priceUSD": 29.99,
+    "playModes": [
+      "TV mode",
+      "Tabletop mode",
+      "Handheld mode"
+    ],
+    "players": {
+      "system": 4,
+      "online": 4
+    },
+    "languages": [
+      "French",
+      "German",
+      "Italian",
+      "Simplified Chinese",
+      "Latin American Spanish",
+      "American English"
+    ],
+    "switch1SizeGB": null,
+    "developer": ""
+  }
+}

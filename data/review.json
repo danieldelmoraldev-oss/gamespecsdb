@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "unmatched": [
   {
    "title": "007 First Light",
@@ -7,6 +7,11 @@
    "candidates": [
     "007-first-light-deluxe-edition-switch-2"
    ]
+  },
+  {
+   "title": "Aliens: Fireteam Elite 2",
+   "format": "game-key-card",
+   "candidates": []
   },
   {
    "title": "Borderlands 4",
@@ -44,7 +49,7 @@
    "candidates": []
   },
   {
-   "title": "Aliens: Fireteam Elite 2",
+   "title": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
    "format": "game-key-card",
    "candidates": []
   },
@@ -74,6 +79,14 @@
    "title": "My Hero Academia: One’s Justice",
    "format": "game-key-card",
    "candidates": []
+  },
+  {
+   "title": "SpongeBob SquarePants: The Cosmic Shake",
+   "format": "game-key-card",
+   "candidates": [
+    "spongebob-squarepants-titans-of-the-tide-ghostly-digital-edition-switch-2",
+    "spongebob-squarepants-titans-of-the-tide-switch-2"
+   ]
   },
   {
    "title": "The Apothecary Diaries: The False Imperial Brother",
